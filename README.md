@@ -61,6 +61,6 @@ Also building **[@Xaol-Studio/pyme-manager-core](https://github.com/Xaol-Studio/
 
 ### `04` · Background & Leadership
 
-- **Google Student Ambassador (2026 Cohort)** — Selected official Ambassador at **UNAM FES Cuautitlán**, representing Google developer tools and AI ecosystems on campus.
+- **Google Student Ambassador (2026 Cohort — Certified)** — Completed official Ambassador tenure at **UNAM FES Cuautitlán**, representing Google developer tools and AI ecosystems on campus.
 - **Co-Founder & Software Developer** at **[@Xaol-Studio](https://xaol-website.vercel.app)** — Building web apps, relational POS/inventory engines, and fiscal tooling for local businesses.
 - **B.Sc. in Informatics** — **Universidad Nacional Autónoma de México (UNAM — FES Cuautitlán)**, complemented by prior municipal government accounting and financial auditing experience.
