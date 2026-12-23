@@ -2,7 +2,7 @@
 
 # Ian Miguel Delgado Huitrón
 
-**Full-Stack & Frontend Software Engineer · Co-Founder at [@Xaol-Studio](https://github.com/Xaol-Studio)**  
+**Full-Stack & Frontend Software Engineer · Founder at [@Xaol-Studio](https://github.com/Xaol-Studio)**  
 Informatics at **UNAM** (FES Cuautitlán) · **Google Student Ambassador 2026** · Mexico City / State of Mexico
 
 <p align="left">
@@ -62,5 +62,5 @@ Also building **[@Xaol-Studio/pyme-manager-core](https://github.com/Xaol-Studio/
 ### `04` · Background & Leadership
 
 - **Google Student Ambassador (2026 Cohort — Certified)** — Completed official Ambassador tenure at **UNAM FES Cuautitlán**, representing Google developer tools and AI ecosystems on campus.
-- **Co-Founder & Software Developer** at **[@Xaol-Studio](https://xaol-website.vercel.app)** — Building web apps, relational POS/inventory engines, and fiscal tooling for local businesses.
+- **Founder & Principal Developer** at **[@Xaol-Studio](https://xaol-website.vercel.app)** — Building web apps, relational POS/inventory engines, and fiscal tooling for local businesses.
 - **B.Sc. in Informatics** — **Universidad Nacional Autónoma de México (UNAM — FES Cuautitlán)**, complemented by prior municipal government accounting and financial auditing experience.

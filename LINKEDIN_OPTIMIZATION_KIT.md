@@ -1,4 +1,4 @@
-# 🚀 LinkedIn Profile Optimization Kit
+# LinkedIn Profile Optimization Kit
 ### Ian Miguel Delgado Huitrón · [@iamhuitron](https://github.com/iamhuitron)
 
 Este documento contiene los bloques de texto exactos, optimizados para SEO de reclutadores y clientes B2B, listos para copiar y pegar en cada sección de tu perfil de LinkedIn.
@@ -16,7 +16,7 @@ Este documento contiene los bloques de texto exactos, optimizados para SEO de re
 *(Optimizado para el límite de 220 caracteres de LinkedIn, palabras clave ATS y autoridad inmediata)*
 
 ```text
-Software Engineer & Co-Founder @ XAOL Studio | Google Student Ambassador 2026 | Full-Stack & Mobile (React Native · TypeScript · Next.js · Python) | Informática UNAM
+Software Engineer & Founder @ XAOL Studio | Google Student Ambassador 2026 | Full-Stack & Mobile (React Native · TypeScript · Next.js · Python) | Informática UNAM
 ```
 
 ---
@@ -25,22 +25,22 @@ Software Engineer & Co-Founder @ XAOL Studio | Google Student Ambassador 2026 | 
 *(Estructurado en formato Storytelling + Autoridad + Moat Híbrido + Llamado a la Acción)*
 
 ```text
-Ingeniero de Software y Co-Fundador en XAOL Studio, seleccionado como Google Student Ambassador 2026 y estudiante de Informática en la UNAM (FES Cuautitlán).
+Ingeniero de Software y Fundador en XAOL Studio, seleccionado como Google Student Ambassador 2026 y estudiante de Informática en la UNAM (FES Cuautitlán).
 
 Combino el diseño de arquitectura de software moderna con el rigor analítico del dominio contable y fiscal (Técnico en Computación Fiscal Contable). Esta intersección me permite desarrollar sistemas fintech, pipelines de datos y aplicaciones móviles de ultra baja latencia donde la integridad matemática y el rendimiento son innegociables.
 
-🛠 Mi stack tecnológico:
+Mi stack tecnológico:
 • Mobile & Web: React Native (Expo SDK 52, New Architecture), TypeScript, Next.js 15, React 19, Tailwind CSS.
 • State & Local-First: Zustand, MMKV (mmap persistence), IndexedDB, Web Workers.
 • Data & Backend: Python 3.12, DuckDB (embedded OLAP), Apache Arrow & Parquet (zero-copy), PostgreSQL, SQLite.
 • Dominio Fintech & Fiscal: SAT CFDI 4.0, Anexo 20, Detección O(1) de empresas fantasma EFOS (Art. 69-B), reconciliación de nómina e impuestos.
 • DevOps: GitHub Actions (CI/CD automatizado, compilación y firmado de APKs), Vercel, Docker, Linux/Bash.
 
-🚀 En XAOL Studio diseñamos soluciones digitales, plataformas web y software a medida para PyMEs y empresas que buscan sistematizar y escalar sus operaciones.
+En XAOL Studio diseñamos soluciones digitales, plataformas web y software a medida para PyMEs y empresas que buscan sistematizar y escalar sus operaciones.
 
-📫 Contacto directo: ianhuitron0687@gmail.com
-🌐 Portafolio en vivo: https://portfolio-pink-five-jaih91sunw.vercel.app/
-💻 Código y proyectos: https://github.com/iamhuitron
+Contacto directo: ianhuitron0687@gmail.com
+Portafolio en vivo: https://iamhuitron.vercel.app/
+Código y proyectos: https://github.com/iamhuitron
 ```
 
 ---
@@ -48,14 +48,14 @@ Combino el diseño de arquitectura de software moderna con el rigor analítico d
 ## 4. Experiencia Laboral
 
 ### Puesto 1: XAOL Studio
-* **Cargo:** Co-Founder & Lead Software Engineer
+* **Cargo:** Founder & Lead Software Engineer
 * **Tipo de empleo:** Jornada completa / Emprendimiento
 * **Nombre de la empresa:** XAOL Studio
 * **Ubicación:** Ciudad de México / Remoto
 * **Fecha de inicio:** Enero 2026 – Actualidad
 * **Descripción:**
 ```text
-Cofundador y líder de arquitectura técnica en XAOL Studio, agencia boutique especializada en desarrollo de software, plataformas web de alta conversión y soluciones de analítica para PyMEs.
+Fundador y líder de arquitectura técnica en XAOL Studio, estudio independiente especializado en desarrollo de software, plataformas web y soluciones de analítica para PyMEs.
 
 • Diseño e implementación de plataformas web y móviles con arquitecturas offline-first y local-first (Next.js, React Native, TypeScript).
 • Automatización de flujos contables, auditoría fiscal masiva de facturas CFDI 4.0 y dashboards de inteligencia comercial (Pareto ABC, segmentación RFM).
