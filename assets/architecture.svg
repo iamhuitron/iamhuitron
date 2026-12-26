@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Engineering Focus Architecture</title>
+  <desc id="arch-desc">01 Web and Mobile UI (Next.js, TypeScript, React Native) feeds 02 Domain and Logic (CSP Solvers, CFDI 4.0, IMSS/LFT) which feeds 03 Columnar Data and Storage (Python, DuckDB, PyArrow, SQL).</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#B89758" />
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="131" rx="8" fill="#0D0C0A" stroke="#262420" stroke-width="1" />
+
+  <!-- Card 01 -->
+  <rect x="20" y="22" width="264" height="88" rx="6" fill="#141210" stroke="#B89758" stroke-opacity="0.7" stroke-width="1" />
+  <rect x="20" y="22" width="264" height="2" rx="1" fill="#B89758" />
+  <text x="152" y="48" text-anchor="middle" fill="#D4B87A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">01</text>
+  <text x="152" y="70" text-anchor="middle" fill="#FAF8F5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Web &amp; Mobile UI</text>
+  <text x="152" y="92" text-anchor="middle" fill="#B0ABA0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Next.js, TypeScript, React Native</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="288" y1="66" x2="322" y2="66" stroke="#B89758" stroke-width="1.5" marker-end="url(#arrow)" />
+
+  <!-- Card 02 -->
+  <rect x="328" y="22" width="264" height="88" rx="6" fill="#141210" stroke="#B89758" stroke-opacity="0.7" stroke-width="1" />
+  <rect x="328" y="22" width="264" height="2" rx="1" fill="#B89758" />
+  <text x="460" y="48" text-anchor="middle" fill="#D4B87A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">02</text>
+  <text x="460" y="70" text-anchor="middle" fill="#FAF8F5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Domain &amp; Logic</text>
+  <text x="460" y="92" text-anchor="middle" fill="#B0ABA0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">CSP Solvers, CFDI 4.0, IMSS/LFT</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="596" y1="66" x2="630" y2="66" stroke="#B89758" stroke-width="1.5" marker-end="url(#arrow)" />
+
+  <!-- Card 03 -->
+  <rect x="636" y="22" width="264" height="88" rx="6" fill="#141210" stroke="#B89758" stroke-opacity="0.7" stroke-width="1" />
+  <rect x="636" y="22" width="264" height="2" rx="1" fill="#B89758" />
+  <text x="768" y="48" text-anchor="middle" fill="#D4B87A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">03</text>
+  <text x="768" y="70" text-anchor="middle" fill="#FAF8F5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Columnar Data &amp; Storage</text>
+  <text x="768" y="92" text-anchor="middle" fill="#B0ABA0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Python, DuckDB, PyArrow, SQL</text>
+</svg>
