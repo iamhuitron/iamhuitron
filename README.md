@@ -20,12 +20,9 @@ Informatics at **UNAM** (FES Cuautitlán) · **Google Student Ambassador 2026** 
 
 I build client-first web applications (**Next.js**, **TypeScript**, **React**), offline-first mobile apps (**React Native**), and analytical **Python** pipelines backed by **DuckDB** and **Parquet**. With prior experience in municipal government accounting, I design software around strict fiscal rules, predictable state, and clean data integrity.
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#141210", "primaryTextColor": "#FAF8F5", "primaryBorderColor": "#B89758", "lineColor": "#B89758", "secondaryColor": "#1D1A16", "tertiaryColor": "#0D0C0A", "mainBkg": "#141210", "nodeBorder": "#B89758", "clusterBkg": "#0D0C0A", "clusterBorder": "#262420", "titleColor": "#D4B87A", "edgeLabelBackground": "#141210"}}}%%
-flowchart LR
-    A["01 - Web & Mobile UI<br/>Next.js, TypeScript, React Native"] --> B["02 - Domain & Logic<br/>CSP Solvers, CFDI 4.0, IMSS/LFT"]
-    B --> C["03 - Columnar Data & Storage<br/>Python, DuckDB, PyArrow, SQL"]
-```
+<p align="left">
+  <img src="./assets/architecture.svg" alt="Engineering Focus: 01 Web & Mobile UI (Next.js, TypeScript, React Native) -> 02 Domain & Logic (CSP Solvers, CFDI 4.0, IMSS/LFT) -> 03 Columnar Data & Storage (Python, DuckDB, PyArrow, SQL)" width="100%" />
+</p>
 
 ---
 
